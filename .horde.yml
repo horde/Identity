@@ -35,6 +35,7 @@ keywords:
   - authentication
   - principal
   - persona
+  - events
 vendor: horde
 
 quality:
