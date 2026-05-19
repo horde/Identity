@@ -57,4 +57,17 @@ final class InMemoryIdentityRepository implements IdentityRepository
 
         return null;
     }
+
+    /** @return list<Identity> */
+    public function findSupersededBy(string $identityId): array
+    {
+        $result = [];
+        foreach ($this->identities as $identity) {
+            if ($identity->supersededBy === $identityId) {
+                $result[] = $identity;
+            }
+        }
+
+        return $result;
+    }
 }

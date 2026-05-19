@@ -35,4 +35,7 @@ interface IdentityRepository
     public function exists(string $id): bool;
 
     public function findByEmail(string $email): ?Identity;
+
+    /** @return list<Identity> */
+    public function findSupersededBy(string $identityId): array;
 }
