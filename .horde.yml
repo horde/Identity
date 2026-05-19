@@ -6,15 +6,17 @@ full: Short headline for Identity
 description: >-
   Foundation classes and interfaces for treating identities as first class
   citizens at the centre of resource ownership, authentication and
-  authorization. Identity has roots in the concept of paypal principals and in decoupling login users from persona.
-  Identity is *not* the same as Horde_Prefs_Identity which is more like an email profile but takes over some of its concepts.
+  authorization. Identity has roots in the concept of paypal principals and in
+  decoupling login users from persona. Identity is *not* the same as
+  Horde_Prefs_Identity which is more like an email profile but takes over some
+  of its concepts.
 list: horde
 homepage: http://www.horde.org/libraries/Horde_Identity
 version:
-  release: 1.0.0alpha1
+  release: 1.0.0-RC1
   api: 1.0.0
 state:
-  release: alpha
+  release: RC
   api: alpha
 license:
   identifier: LGPL-2.1
@@ -37,7 +39,6 @@ keywords:
   - persona
   - events
 vendor: horde
-
 quality:
   phpstan:
     level: 9

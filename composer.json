@@ -16,9 +16,10 @@
         "authorization",
         "authentication",
         "principal",
-        "persona"
+        "persona",
+        "events"
     ],
-    "time": "2026-04-20",
+    "time": "2026-05-19",
     "repositories": [],
     "require": {
         "php": "^8.1"
@@ -37,5 +38,10 @@
     },
     "config": {
         "allow-plugins": {}
+    },
+    "extra": {
+        "branch-alias": {
+            "dev-FRAMEWORK_6_0": "1.x-dev"
+        }
     }
 }
