@@ -1,15 +1,15 @@
 ---
-1.0.0alpha1:
+1.0.0:
   api: 1.0.0
   state:
-    release: alpha
-    api: alpha
-  date: 2026-04-19
+    release: stable
+    api: stable
+  date: 2026-06-15
   license:
     identifier: LGPL-2.1
-    uri: http://www.horde.org/licenses/lgpl21
-  notes: |
-    Initial release
+    uri: https://spdx.org/licenses/LGPL-2.1.html
+  notes: |-
+    chore(gitignore): Add var and web dirs to ignore list
 1.0.0-RC1:
   api: 1.0.0-RC1
   state:
@@ -21,3 +21,14 @@
     uri: https://spdx.org/licenses/LGPL-2.1.html
   notes: |-
     feat: Add findSupersededBy to IdentityRepository
+1.0.0alpha1:
+  api: 1.0.0
+  state:
+    release: alpha
+    api: alpha
+  date: 2026-04-19
+  license:
+    identifier: LGPL-2.1
+    uri: http://www.horde.org/licenses/lgpl21
+  notes: |
+    Initial release

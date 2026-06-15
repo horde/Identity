@@ -19,7 +19,7 @@
         "persona",
         "events"
     ],
-    "time": "2026-05-19",
+    "time": "2026-06-15",
     "repositories": [],
     "require": {
         "php": "^8.1"

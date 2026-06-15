@@ -13,10 +13,10 @@ description: >-
 list: horde
 homepage: http://www.horde.org/libraries/Horde_Identity
 version:
-  release: 1.0.0-RC1
+  release: 1.0.0
   api: 1.0.0
 state:
-  release: RC
+  release:
   api: alpha
 license:
   identifier: LGPL-2.1
